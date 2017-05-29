@@ -1,1 +1,1 @@
-![uml](http://imgur.com/a/Y528h)wait a minute 
+![uml](http://imgur.com/a/Y528h)
