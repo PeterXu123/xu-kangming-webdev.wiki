@@ -1,0 +1,1 @@
+I have the code for friend list. It's in profile page. when you click the button, it will bring you to friend list page that lists all the friends that follow you and you follow. And also, there  is a search friend input field. You give their id, and then you can can add them. Others are very similar to my assignment code. Finally, I will combine them.
