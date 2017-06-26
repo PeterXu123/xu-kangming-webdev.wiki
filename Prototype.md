@@ -6,3 +6,8 @@ user can search movie in search movie page. you can go there in homepage. Visito
 
 Users could follow a user and unfollow the user.
 
+
+Edit: 
+You can see the project. It includes all of them. For example. aa follows bb. In bb friend page, aa is bb's followers. 
+You can always go to the page you want except for the case that you go to imdb website.
+
